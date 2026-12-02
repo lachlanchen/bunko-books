@@ -12,14 +12,15 @@
     "ko",
     "vi",
     "ru",
-    "fr"
+    "fr",
+    "ar"
   ],
   "basis": "Independent edited AI-assisted companion notes by the owner, adapted from public lectures; not a transcript, Susskind manuscript or endorsed edition. Source repo GPL-3.0. Additional aligned layers use published, AI-assisted translations of the same source. Equations and original figures are retained.",
   "references": [
     "https://github.com/lachlanchen/leonardsusskind/tree/main/generated_course_notes/supplementary/particle_physics_3_supersymmetry_and_grand_unification/2010_spring",
     "https://github.com/lachlanchen/leonardsusskind/tree/main/translations/supplementary--particle_physics_3_supersymmetry_and_grand_unification--2010_spring"
   ],
-  "checked": "2026-11-24",
+  "checked": "2026-12-03",
   "cover": {
     "textFree": false,
     "originalDesign": true,

@@ -12,14 +12,15 @@
     "zh-Hant",
     "ko",
     "vi",
-    "ru"
+    "ru",
+    "ar"
   ],
   "basis": "Independent edited AI-assisted companion notes by the owner, adapted from public lectures; not a transcript, Susskind manuscript or endorsed edition. Original source repo is GPL-3.0; preserve attribution and GPL terms. Additional aligned layers use published, AI-assisted translations of the same source. Equations and original figures are retained.",
   "references": [
     "https://github.com/lachlanchen/leonardsusskind/tree/main/generated_course_notes/core/special_relativity/2012_spring_theoretical_minimum",
     "https://github.com/lachlanchen/leonardsusskind/tree/main/translations/core--special_relativity--2012_spring_theoretical_minimum"
   ],
-  "checked": "2026-11-24",
+  "checked": "2026-12-03",
   "cover": {
     "textFree": false,
     "originalDesign": true,

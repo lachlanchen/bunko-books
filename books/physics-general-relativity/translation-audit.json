@@ -11,7 +11,8 @@
     "zh-Hant",
     "ko",
     "vi",
-    "ru"
+    "ru",
+    "ar"
   ],
   "mathExpressionsChecked": 3462,
   "chapters": [
@@ -101,7 +102,8 @@
     "zh-Hant": "96dbcaebc26370030003208838dab072c352d7b16ab3a95cb41548e4a65e99e1",
     "ko": "6d837e8408cceb3d3ac5247afe3689cf8af141999a9b082beacd1792a40f2fc3",
     "vi": "83b827a1e17f8e741af74de2f95512a8e8c4709f871264ec36d464f2735f35aa",
-    "ru": "33321b321ceabba65829699af9bfa1fbd22b6d6dcd343251c6b88c2563fa5be1"
+    "ru": "33321b321ceabba65829699af9bfa1fbd22b6d6dcd343251c6b88c2563fa5be1",
+    "ar": "4b52cec98e79bf9f451499e8bb39ba172491b9814856954f9c290bfef37cfc66"
   },
   "layerSourceCommits": {
     "fr": "3d71d79114e2f43af9a21daa52bc0434c3790a4a",
@@ -110,6 +112,7 @@
     "zh-Hant": "3d71d79114e2f43af9a21daa52bc0434c3790a4a",
     "ko": "3d71d79114e2f43af9a21daa52bc0434c3790a4a",
     "vi": "3d71d79114e2f43af9a21daa52bc0434c3790a4a",
-    "ru": "3d71d79114e2f43af9a21daa52bc0434c3790a4a"
+    "ru": "3d71d79114e2f43af9a21daa52bc0434c3790a4a",
+    "ar": "d085e4ddcb2418a38159724dc2cc199089834237"
   }
 }

@@ -11,7 +11,8 @@
     "ko",
     "vi",
     "ru",
-    "de"
+    "de",
+    "ar"
   ],
   "mathExpressionsChecked": 3462,
   "chapters": [
@@ -101,7 +102,8 @@
     "ko": "6e7713cc730c144a0bda0e448db47ada6b8fdc1694dc7351f1ff2ae78ef95957",
     "vi": "90edbe6ba9c2ffc9dc2e2cbfb15679b6e9969d5494ca43ed730e6f05b8f19930",
     "ru": "a2b49047e9ee7ce99de852f2d11ab14831611f035e6922f08313bb85a0ca441e",
-    "de": "50e50984950b270e66c7934be0c6c044b0f41030efd32935b8630d69e305bdbb"
+    "de": "50e50984950b270e66c7934be0c6c044b0f41030efd32935b8630d69e305bdbb",
+    "ar": "f25476b40eca1c2ecdbb960b14f2ac958a4decbb1e09b166a9bd4af4d0a2de50"
   },
   "layerSourceCommits": {
     "fr": "3d71d79114e2f43af9a21daa52bc0434c3790a4a",
@@ -110,6 +112,7 @@
     "ko": "3d71d79114e2f43af9a21daa52bc0434c3790a4a",
     "vi": "3d71d79114e2f43af9a21daa52bc0434c3790a4a",
     "ru": "3d71d79114e2f43af9a21daa52bc0434c3790a4a",
-    "de": "3d71d79114e2f43af9a21daa52bc0434c3790a4a"
+    "de": "3d71d79114e2f43af9a21daa52bc0434c3790a4a",
+    "ar": "d085e4ddcb2418a38159724dc2cc199089834237"
   }
 }
